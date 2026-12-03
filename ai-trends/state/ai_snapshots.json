@@ -3,126 +3,126 @@
     "https://openai.com/news/": {
       "title": "OpenAI News",
       "category": "Foundation models and generative AI",
-      "sha256": "01b8f4ca18232c3cad977f8ca285cd8975c8decc38edb82e22380a18566d36a6",
-      "last_checked": "2026-12-03",
+      "sha256": "f4d1ed64066ae5c05c5682028d806cbc338f0b54437a3645e572e60b9d54a596",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://deepmind.google/discover/blog/": {
       "title": "Google DeepMind Blog",
       "category": "Foundation models and generative AI",
-      "sha256": "40a56e123a5936e6c3723c1b9c543d5c0c67ec92a72f360880da9f0ee05ae6c5",
-      "last_checked": "2026-12-03",
+      "sha256": "ff3da109b9b8c44a037bc0fc0e5316f655a836159bb9a5b18417d56fb5b57c59",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://www.anthropic.com/news": {
       "title": "Anthropic News",
       "category": "Foundation models and generative AI",
-      "sha256": "d075e0aad8d1adc577ff517ec74244d038e4b028512b04cea88321426f205a7f",
-      "last_checked": "2026-12-03",
+      "sha256": "a7cd3886e921d3d011d9f847484dc7c4314a9f025eb06769ff33a1f548d6c057",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://ai.meta.com/blog/": {
       "title": "Meta AI Blog",
       "category": "Foundation models and generative AI",
       "sha256": "e4a851415062735a5ddf6aa4def75250fd165dabd93e811fef53979826265223",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://mistral.ai/news/": {
       "title": "Mistral AI News",
       "category": "Foundation models and generative AI",
-      "sha256": "cdc4be5f1e8cf89c2132aa9cdcb7e0a1ef69496b3090788a7fed87e2b06a8bac",
-      "last_checked": "2026-12-03",
+      "sha256": "4ff6afaeffdbdff2351e6a33a3dbb830ba0b2b7d117478ebfafd064ebc783e5e",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://blogs.microsoft.com/ai/": {
       "title": "Microsoft AI Blog",
       "category": "Enterprise AI and platforms",
-      "sha256": "f88dc27657ef84ab707e30026d240122b7a4b3cf9fb279b281f87235e34a8fda",
-      "last_checked": "2026-12-03",
+      "sha256": "c6bafbbfc37096bbacf908583969919bdacc1988437dd7c367b153dcc892fd53",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://aws.amazon.com/blogs/machine-learning/": {
       "title": "AWS Machine Learning Blog",
       "category": "Enterprise AI and platforms",
       "sha256": "98d8e2e9e56d570454bde6019c5b316dc8d9241d50eb3992488e9b124b0c7bad",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://cloud.google.com/blog/products/ai-machine-learning": {
       "title": "Google Cloud AI Blog",
       "category": "Enterprise AI and platforms",
-      "sha256": "c2c5305ad8cdf8d656219047ddb08c36903f45ee760c1fd343ddcb30eb71dbb3",
-      "last_checked": "2026-12-03",
+      "sha256": "4bad0e76602c5e290dee34cc655d7f9b6eb28fc5359c12c25336bf862ab6d1af",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://blogs.nvidia.com/blog/category/deep-learning/": {
       "title": "NVIDIA Blog - AI",
       "category": "Enterprise AI and platforms",
-      "sha256": "f0c9a26a6d814fb4b567004a210a68b76a2cd4b141a533a23d52d1ae1c7126e7",
-      "last_checked": "2026-12-03",
+      "sha256": "7aa0ea2ad1a0430b22563ecfe9348a06a2f5ff1629f318e84f4884f16cb6d53e",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://digital-strategy.ec.europa.eu/en/policies/ai-office": {
       "title": "EU AI Office",
       "category": "AI governance and regulation",
       "sha256": "d23c6e6198da8470a2d3d31ea28a2cb4883a47ea086111abb67aa08b1da52609",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai": {
       "title": "European Commission - AI Act",
       "category": "AI governance and regulation",
       "sha256": "3c0c75994d6941e1510cd154056134775d7169c0482745cc5e6408935bb7c321",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://oecd.ai/en/": {
       "title": "OECD AI Policy Observatory",
       "category": "AI governance and regulation",
       "sha256": "9dbd3dc568ede9e721845154b6d732f7ec1db13e859f9113f0b61639ef46a9cc",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://airc.nist.gov/": {
       "title": "NIST AI Resource Center",
       "category": "AI governance and regulation",
-      "sha256": "18fbff6649615e95218c303e548c67e365cf2e7088d436dac85844841b87e2e2",
-      "last_checked": "2026-12-03",
+      "sha256": "6f7d5a4ccbb3f560f0975dccda9d98087ac9ff090b06f2f8a6ee46068212c6fd",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://hai.stanford.edu/news": {
       "title": "Stanford HAI News",
       "category": "AI safety and research",
-      "sha256": "451511442ce3c9dbfbc1db44be9c0ec86f6c16aafffe46863c2ae84d27841a89",
-      "last_checked": "2026-12-03",
+      "sha256": "097f96792f281da7d672f587961fe9c103464fa513603e7d9b5a9dfee538a04d",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://news.mit.edu/topic/artificial-intelligence2": {
       "title": "MIT News - Artificial Intelligence",
       "category": "AI safety and research",
       "sha256": "f873f0d9f47eeb7c0e5062997f30381c5739f572bf78c8d8c13231b12177bf87",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://arxiv.org/list/cs.AI/recent": {
       "title": "arXiv cs.AI recent",
       "category": "AI safety and research",
-      "sha256": "c2c12431325345e14d438c654df8df7de3eadb493c67762c2448cee51b91a268",
-      "last_checked": "2026-12-03",
+      "sha256": "c4bdaf963e1777fdd25e334e82ba4d5fd2e2f5d4b95d79253aea45c30263c3d7",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://arxiv.org/list/cs.LG/recent": {
       "title": "arXiv cs.LG recent",
       "category": "AI safety and research",
-      "sha256": "616d0917354c4063bd26a814f335a20666a622737fa36a96b507d4e02b04d571",
-      "last_checked": "2026-12-03",
+      "sha256": "71430b21550ea5afd787e72abd2f0b21f82a3bd13abcb3709e68d3bc290264f4",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://www.meti.go.jp/english/policy/mono_info_service/index.html": {
       "title": "METI - AI and Digital Policy",
       "category": "Japan and industry AI trends",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.meti.go.jp/english/policy/mono_info_service/index.html"
     },
@@ -130,14 +130,14 @@
       "title": "IPA Digital Architecture Design Center",
       "category": "Japan and industry AI trends",
       "sha256": "9681f864c913f9cb4ca18670b77c4aad71b575fb840c529fda0f88f2ff96dd4f",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://www.jetro.go.jp/en/news/": {
       "title": "JETRO Business News",
       "category": "Japan and industry AI trends",
       "sha256": "4052537ff349439d8acd7690cac0fa12b72231e87a422ba63475cd5e9abdfa56",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/en/news/"
     }
