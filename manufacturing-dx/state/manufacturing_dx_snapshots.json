@@ -44,12 +44,13 @@
       "category": "SAP and ERP",
       "sha256": "2899ab67ff13d338caa1c725f5e533b85ac627757c5fe6537c37be3bbc044f51",
       "last_checked": "2026-12-04",
-      "status": "ok"
+      "status": "error",
+      "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/scm/digital-manufacturing.html"
     },
     "https://blogs.sw.siemens.com/": {
       "title": "Siemens Digital Industries Software Blog",
       "category": "PLM and digital thread",
-      "sha256": "e13f75409afc6e6e9aac108231bff530db3aa76bc47f04a9b4f3700185c3f56d",
+      "sha256": "adc2f5dd0980313c54e6695c7555757223a2fe95bbd11330dcb0fe0bea2320b7",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -63,7 +64,7 @@
     "https://www.3ds.com/newsroom": {
       "title": "Dassault Systemes Newsroom",
       "category": "PLM and digital thread",
-      "sha256": "e8174baeae218c9679425a137824ff8d94e7b0d1a5e73fea58a8bd1b96f96dab",
+      "sha256": "9ad2658b3a15f54e42f82705e3aac84b43e4e6127826713b3c59a070f3ae8923",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -112,7 +113,7 @@
     "https://www.microsoft.com/en-us/dynamics-365/products/supply-chain-management": {
       "title": "Microsoft Supply Chain Platform",
       "category": "SCM and planning",
-      "sha256": "e3f435b0bb0369d27f29d1ab6e31c2b4ffc025ea30d4013993fb19dc857a2cca",
+      "sha256": "161bb6cb576786118c4d5a1cf25f23505b84ad92343cffb5e1f5baeb248026c1",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -140,7 +141,7 @@
     "https://www.se.com/ww/en/about-us/newsroom/": {
       "title": "Schneider Electric Newsroom",
       "category": "Manufacturing DX and smart factory",
-      "sha256": "fb146e01d4beee406d12848adfd938ca629a451b2b1c6eba3c0840d9dfcf35e0",
+      "sha256": "ebe86eda5809882b6573b54f0e3fab4218b5201ffde45a50a4bbe2ee10bdcb8c",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -170,8 +171,7 @@
       "category": "Manufacturing DX and smart factory",
       "sha256": "a164cab7ce2755093d154f575061e06e78050ac3ecbfe19bfc5098744119dd50",
       "last_checked": "2026-12-04",
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.nec.com/en/press/"
+      "status": "ok"
     },
     "https://www.fujitsu.com/global/about/resources/news/": {
       "title": "Fujitsu News",
@@ -186,7 +186,7 @@
       "category": "Regulation DX and product traceability",
       "last_checked": "2026-12-04",
       "status": "error",
-      "error": "404 Client Error: Not Found for url: https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation_en"
+      "error": "429 Client Error: Too Many Requests for url: https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation_en"
     },
     "https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation/digital-product-passport_en": {
       "title": "European Commission - Digital Product Passport",
@@ -205,7 +205,7 @@
     "https://www.plattform-i40.de/IP/Navigation/EN/Manufacturing-X/Manufacturing-X.html": {
       "title": "Manufacturing-X",
       "category": "Regulation DX and product traceability",
-      "sha256": "007c25f2e69fe226154d5c6c3d27b2d4e9fa056f507acac99e4ac4adf672f0d7",
+      "sha256": "568023d5b77e217e782ad96d73bb2df4c7aeeac6b778bc7b9a95e7643c5edb2f",
       "last_checked": "2026-12-04",
       "status": "ok"
     }
