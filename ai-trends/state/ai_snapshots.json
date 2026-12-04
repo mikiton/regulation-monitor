@@ -17,7 +17,7 @@
     "https://www.anthropic.com/news": {
       "title": "Anthropic News",
       "category": "Foundation models and generative AI",
-      "sha256": "a7cd3886e921d3d011d9f847484dc7c4314a9f025eb06769ff33a1f548d6c057",
+      "sha256": "cae4d3227b070c0dc1bbd29285d4a7e5c096dbe3b65f24f8802ec332348e6b8a",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -73,7 +73,7 @@
     "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai": {
       "title": "European Commission - AI Act",
       "category": "AI governance and regulation",
-      "sha256": "3c0c75994d6941e1510cd154056134775d7169c0482745cc5e6408935bb7c321",
+      "sha256": "9f1838d374bae21667b088ad9ec69554452aa20bb55f51aeec947e5ae9201c54",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -94,28 +94,28 @@
     "https://hai.stanford.edu/news": {
       "title": "Stanford HAI News",
       "category": "AI safety and research",
-      "sha256": "097f96792f281da7d672f587961fe9c103464fa513603e7d9b5a9dfee538a04d",
+      "sha256": "aa399501ed6bd529a9c3b0d801ee14de3db822dca74b9776f12126b063ad7406",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://news.mit.edu/topic/artificial-intelligence2": {
       "title": "MIT News - Artificial Intelligence",
       "category": "AI safety and research",
-      "sha256": "f873f0d9f47eeb7c0e5062997f30381c5739f572bf78c8d8c13231b12177bf87",
+      "sha256": "82ecc0a0590c1829996c7a674346fbedc8814b523371bb13b04b11195cdb273c",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://arxiv.org/list/cs.AI/recent": {
       "title": "arXiv cs.AI recent",
       "category": "AI safety and research",
-      "sha256": "c4bdaf963e1777fdd25e334e82ba4d5fd2e2f5d4b95d79253aea45c30263c3d7",
+      "sha256": "a317379afdaacc083ccd31bfbdbf67661708ce25fe5232252369e0a87b3c9ae5",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
     "https://arxiv.org/list/cs.LG/recent": {
       "title": "arXiv cs.LG recent",
       "category": "AI safety and research",
-      "sha256": "71430b21550ea5afd787e72abd2f0b21f82a3bd13abcb3709e68d3bc290264f4",
+      "sha256": "0289039b3d5ac1466149494f63fdc1003818d507395faad41c10a6ac4ddcf059",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -138,8 +138,7 @@
       "category": "Japan and industry AI trends",
       "sha256": "4052537ff349439d8acd7690cac0fa12b72231e87a422ba63475cd5e9abdfa56",
       "last_checked": "2026-12-04",
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/en/news/"
+      "status": "ok"
     }
   }
 }
