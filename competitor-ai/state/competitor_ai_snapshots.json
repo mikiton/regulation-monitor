@@ -32,7 +32,7 @@
     "https://www.bruker.com/en/news-and-events/news.html": {
       "title": "Bruker News",
       "category": "Analytical instruments and laboratory AI",
-      "sha256": "da104c0dabb560c8a36c4a951a4ed1a38e48df190e3e59805790486dc830f483",
+      "sha256": "9b5636eb385b3e0bd50483d94f75e182c840e2f8a5bc1c8f2479992d5a808026",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -130,7 +130,7 @@
     "https://www.horiba.com/int/company/news/": {
       "title": "HORIBA News",
       "category": "Japanese analytical and measurement competitors",
-      "sha256": "48fe59015be2d92ca9eb91f947406bb5d80818abe15b8bb222a1f47677f015ce",
+      "sha256": "8a1ecd09a727733f8b0e3cc9c844951b06bd86e0f3bfda9f96ba0668fc989411",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -144,7 +144,7 @@
     "https://www.nikon.com/company/news/": {
       "title": "Nikon News",
       "category": "Japanese analytical and measurement competitors",
-      "sha256": "796aca0eb5da57489eeddf07b223b1a6281bc1519b7f4646b02b252b97f8300c",
+      "sha256": "7d2252fcede292cdf8d27f441dc9804afd26c008fee9e21be40cd5b7ddcb8a2d",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -179,7 +179,7 @@
     "https://www.illumina.com/company/news-center.html": {
       "title": "Illumina News Center",
       "category": "Life science and lab automation platforms",
-      "sha256": "d6c2cb4f6f4cf9057326bf1e2139fad64d970874351682449c4657d3e3516fd9",
+      "sha256": "3e0a95cb329b9ac55ec61d342537c2fa7c76ca3ab483710f4a60f89da92ab4a8",
       "last_checked": "2026-12-04",
       "status": "ok"
     }
