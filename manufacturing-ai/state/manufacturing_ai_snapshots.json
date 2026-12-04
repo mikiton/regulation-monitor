@@ -3,7 +3,7 @@
     "https://press.siemens.com/global/en": {
       "title": "Siemens Newsroom",
       "category": "Manufacturing automation and industrial AI",
-      "sha256": "70c6faf0047433a48895350518ddf7ba827086f0c10ebe79027ee0e4b9f93b5d",
+      "sha256": "ab935a03588ccd6e95f95064904d23da8d189280415aec7f5f052f1b8e28292c",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -17,7 +17,7 @@
     "https://www.se.com/ww/en/about-us/newsroom/": {
       "title": "Schneider Electric Newsroom",
       "category": "Manufacturing automation and industrial AI",
-      "sha256": "ce6e3b45930c50acc3b2ca414466c1e3081dc73fe5b371bb0aa20276eaf5339e",
+      "sha256": "f813cb50addb5debf328d21e34ddc617c2ad389f0a56a5a1d4f2fa63e48564ed",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -67,7 +67,7 @@
     "https://news.panasonic.com/global/": {
       "title": "Panasonic Newsroom",
       "category": "Japanese manufacturing and industrial AI",
-      "sha256": "ba972700aea76336aed96cff1fe9c84ba111dec8593d5e67d9e9eb255af392b8",
+      "sha256": "5e4cfdb0fbabac60fb5ed3feee7efd44f97159a038bcc2de46223a641d57b76d",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -116,7 +116,7 @@
     "https://www.bruker.com/en/news-and-events/news.html": {
       "title": "Bruker News",
       "category": "Healthcare and analytical instruments AI",
-      "sha256": "2b4b183e28539d4392f696c42585abfc72769d64d1965e85c2c3c6f993a8142f",
+      "sha256": "c3c4f14f6ad83e184bd9d921ca4204153d010737329dd8cb462c6a0e6b9c3e00",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
@@ -165,7 +165,7 @@
     "https://www.3ds.com/newsroom": {
       "title": "Dassault Systemes Newsroom",
       "category": "Industrial AI platforms and digital manufacturing",
-      "sha256": "e8174baeae218c9679425a137824ff8d94e7b0d1a5e73fea58a8bd1b96f96dab",
+      "sha256": "9ad2658b3a15f54e42f82705e3aac84b43e4e6127826713b3c59a070f3ae8923",
       "last_checked": "2026-12-04",
       "status": "ok"
     },
