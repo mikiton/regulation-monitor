@@ -3,28 +3,28 @@
     "https://press.siemens.com/global/en": {
       "title": "Siemens Newsroom",
       "category": "Manufacturing automation and industrial AI",
-      "sha256": "41101d93116e10da480d3f0820f6debed75321f48e51ef585f9ee09a91da6155",
-      "last_checked": "2026-12-10",
+      "sha256": "cbb52b5b6aa20e2763959854d22c8f3788b9711acb3ba88d76e06703ed7273f0",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.bosch-presse.de/pressportal/de/en/press-release.html": {
       "title": "Bosch Press Portal",
       "category": "Manufacturing automation and industrial AI",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "404 Client Error:  for url: https://www.bosch-presse.de/pressportal/de/en/press-release.html"
     },
     "https://www.se.com/ww/en/about-us/newsroom/": {
       "title": "Schneider Electric Newsroom",
       "category": "Manufacturing automation and industrial AI",
-      "sha256": "b062c82d6eacd0acc7d3d26bfeb47e5026af1c9c137595a297dbe75979d2564c",
-      "last_checked": "2026-12-10",
+      "sha256": "208f807b596d340e557cb299410ddbef0bd180fdeb44afd7f9a43fceb77ccb12",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://global.abb/group/en/media/news": {
       "title": "ABB News",
       "category": "Manufacturing automation and industrial AI",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://global.abb/group/en/media/news"
     },
@@ -32,70 +32,70 @@
       "title": "Honeywell News",
       "category": "Manufacturing automation and industrial AI",
       "sha256": "e8944888540742c74b35e897dbf31f14ed8035a46c88a262b9d56a08c081db26",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.hitachi.com/New/cnews/index.html": {
       "title": "Hitachi News Releases",
       "category": "Japanese manufacturing and industrial AI",
       "sha256": "22fe559bc0517034c6f60ff8b0850122267695c8cce68d6d2be3937fda8080cd",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.mitsubishielectric.com/news/": {
       "title": "Mitsubishi Electric News Releases",
       "category": "Japanese manufacturing and industrial AI",
       "sha256": "66e7031ff955c7b4d8e7da96ba7462d58ffd96e79f3b11238d7414fb28a8e15b",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.nec.com/en/press/": {
       "title": "NEC News Releases",
       "category": "Japanese manufacturing and industrial AI",
       "sha256": "a164cab7ce2755093d154f575061e06e78050ac3ecbfe19bfc5098744119dd50",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.fujitsu.com/global/about/resources/news/": {
       "title": "Fujitsu Customer Stories and News",
       "category": "Japanese manufacturing and industrial AI",
       "sha256": "362b82d4d3c2b955bd0ec43656c4c6c653bdecebad42369b39db52fc20c06b8c",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "429 Client Error: Too Many Requests for url: https://global.fujitsu/en-global/newsroom"
     },
     "https://news.panasonic.com/global/": {
       "title": "Panasonic Newsroom",
       "category": "Japanese manufacturing and industrial AI",
-      "sha256": "4aed261ffed6447c74b0929f8a5a63ae10a3ee73ff64a8554faa2c7f605c02bd",
-      "last_checked": "2026-12-10",
+      "sha256": "253232d44638907de1f2c40857b5c532d4280305fab8c2c201666485c79060eb",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.siemens-healthineers.com/press": {
       "title": "Siemens Healthineers Press",
       "category": "Healthcare and analytical instruments AI",
-      "sha256": "8d444c2ff5eda8e4ea65dce74b9b69797b34269e9ceb31d050dbacc6d00e9fed",
-      "last_checked": "2026-12-10",
+      "sha256": "f3d9f042b7e56686db52e7b935a12aa098b51500e3da0f10a63803f7ac0d361f",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.philips.com/a-w/about/news/home.html": {
       "title": "Philips News Center",
       "category": "Healthcare and analytical instruments AI",
       "sha256": "ba8123a102f795f12b3a874826e2931f7a65b99dd84068c47ac019f1e3b9beb0",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://corporate.thermofisher.com/en/newsroom.html": {
       "title": "Thermo Fisher Scientific Newsroom",
       "category": "Healthcare and analytical instruments AI",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://corporate.thermofisher.com/en/newsroom.html"
     },
     "https://www.agilent.com/about/newsroom": {
       "title": "Agilent Newsroom",
       "category": "Healthcare and analytical instruments AI",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.agilent.com/about/newsroom"
     },
@@ -103,34 +103,34 @@
       "title": "Danaher News",
       "category": "Healthcare and analytical instruments AI",
       "sha256": "caa880bf75f18bd99b7614660e98d805fabf80ddf65031cf176e88e5e075c4b2",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.waters.com/nextgen/us/en/about-waters/newsroom.html": {
       "title": "Waters Newsroom",
       "category": "Healthcare and analytical instruments AI",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.waters.com/nextgen/us/en/about-waters/newsroom.html"
     },
     "https://www.bruker.com/en/news-and-events/news.html": {
       "title": "Bruker News",
       "category": "Healthcare and analytical instruments AI",
-      "sha256": "337530893c27269891c6f005c616a45d519ea81ee940aac468a082f90ddbb975",
-      "last_checked": "2026-12-10",
+      "sha256": "13b81a7075bdadb341083c4944a87c6da2b4570059d3064eb2707725744bdcb8",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.roche.com/media/releases": {
       "title": "Roche Media Releases",
       "category": "Healthcare and analytical instruments AI",
       "sha256": "09b9246cd51f73d9f063772a4f9645a0a648b8c6920342d1f9b2051b13c7da0f",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://blogs.nvidia.com/blog/category/industries/industrial-robotics/": {
       "title": "NVIDIA Industrial and Robotics Blog",
       "category": "Industrial AI platforms and digital manufacturing",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://blogs.nvidia.com/blog/category/industries/industrial-robotics/"
     },
@@ -138,13 +138,13 @@
       "title": "Microsoft Manufacturing Blog",
       "category": "Industrial AI platforms and digital manufacturing",
       "sha256": "915f76bd69a09fa2ede50242298f01d52ef0dac699ed4ae9433b9b8768f9956b",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://aws.amazon.com/blogs/industries/category/industries/industrial/": {
       "title": "AWS Industrial Blog",
       "category": "Industrial AI platforms and digital manufacturing",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "error",
       "error": "404 Client Error:  for url: https://aws.amazon.com/blogs/industries/category/industries/industrial/"
     },
@@ -152,28 +152,28 @@
       "title": "Google Cloud Manufacturing Blog",
       "category": "Industrial AI platforms and digital manufacturing",
       "sha256": "c3cef8116810a76860559c12e7c4db6bf531ceb4ae470cdeadb6c577adacd98c",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://news.sap.com/topics/industries/": {
       "title": "SAP News Center - Industries",
       "category": "Industrial AI platforms and digital manufacturing",
       "sha256": "f73b4a56dd8c3d0cfaf61ea6418eb47431762a4d3866e00234f9849547618c44",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.3ds.com/newsroom": {
       "title": "Dassault Systemes Newsroom",
       "category": "Industrial AI platforms and digital manufacturing",
       "sha256": "9ad2658b3a15f54e42f82705e3aac84b43e4e6127826713b3c59a070f3ae8923",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     },
     "https://www.ptc.com/en/news": {
       "title": "PTC News",
       "category": "Industrial AI platforms and digital manufacturing",
       "sha256": "899e6364d67b7169b5cea81ea27e9ea6b75846c557f8b3f71d6bf6f5c6ed0f2c",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "status": "ok"
     }
   }
