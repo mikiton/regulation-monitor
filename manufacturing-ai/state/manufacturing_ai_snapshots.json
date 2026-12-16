@@ -17,7 +17,7 @@
     "https://www.se.com/ww/en/about-us/newsroom/": {
       "title": "Schneider Electric Newsroom",
       "category": "Manufacturing automation and industrial AI",
-      "sha256": "fff5a9e004dcb1870fc2b3d15c41eb58484224ccdc73671f857142fae64b0f11",
+      "sha256": "62a535d200323f98546782d4334acdeaa6a1a2b96480670e1fb818c32772d9bd",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -116,7 +116,7 @@
     "https://www.bruker.com/en/news-and-events/news.html": {
       "title": "Bruker News",
       "category": "Healthcare and analytical instruments AI",
-      "sha256": "abc5c964677da67fa845ce60738568ddf9431c40d9b74d58bd77dc636767cd02",
+      "sha256": "1f0519fa11be02f17b2fddf4e91298234c613590f70850ffe64ebdeddc3886b3",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -165,7 +165,7 @@
     "https://www.3ds.com/newsroom": {
       "title": "Dassault Systemes Newsroom",
       "category": "Industrial AI platforms and digital manufacturing",
-      "sha256": "774a544791fba58d0fb7bc42e41b30af21e466816c4d959130e4f06a731041c2",
+      "sha256": "8f9ad9f7d7e895af98f9c44004c78c685f1eb89fb4e5bed2b81c13b818d29ead",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
