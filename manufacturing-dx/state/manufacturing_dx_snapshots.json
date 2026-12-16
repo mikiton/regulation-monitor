@@ -28,8 +28,7 @@
       "category": "SAP and ERP",
       "sha256": "cc630a06f5382691c5324a7af62109dd29f23437419c4c37bbef10a796369ec8",
       "last_checked": "2026-12-16",
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/technology-platform.html"
+      "status": "ok"
     },
     "https://www.sap.com/products/scm/integrated-business-planning.html": {
       "title": "SAP Integrated Business Planning",
@@ -44,27 +43,26 @@
       "category": "SAP and ERP",
       "sha256": "2899ab67ff13d338caa1c725f5e533b85ac627757c5fe6537c37be3bbc044f51",
       "last_checked": "2026-12-16",
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/scm/digital-manufacturing.html"
+      "status": "ok"
     },
     "https://blogs.sw.siemens.com/": {
       "title": "Siemens Digital Industries Software Blog",
       "category": "PLM and digital thread",
-      "sha256": "fe14b029890a3fa1c9ef10f96a4a6bcd0647e18557274506aa03763d1d2f1131",
+      "sha256": "d0a9fb4ad3008fa855bc704ce7de56ebd56a59717748c3593e2e214bef64111a",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://plm.sw.siemens.com/en-US/teamcenter/": {
       "title": "Siemens Teamcenter",
       "category": "PLM and digital thread",
-      "sha256": "f51b93db1fc6964a4afb40e0436167c7aed95630141e43b4f57659e36080c275",
+      "sha256": "ca67dfc1a74276cc7ece068c590f73b4439232e6bc253971651fdf9d193f72d3",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://www.3ds.com/newsroom": {
       "title": "Dassault Systemes Newsroom",
       "category": "PLM and digital thread",
-      "sha256": "774a544791fba58d0fb7bc42e41b30af21e466816c4d959130e4f06a731041c2",
+      "sha256": "8f9ad9f7d7e895af98f9c44004c78c685f1eb89fb4e5bed2b81c13b818d29ead",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -113,7 +111,7 @@
     "https://www.microsoft.com/en-us/dynamics-365/products/supply-chain-management": {
       "title": "Microsoft Supply Chain Platform",
       "category": "SCM and planning",
-      "sha256": "12b0e0c613955702ce5e723b24c89d559afb6261e28f41cc885d0e607fea81db",
+      "sha256": "5c1b0a8a14e13ed77e47af46512e9548f7c15f22d298df404db17ff794c5b7c2",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -141,7 +139,7 @@
     "https://www.se.com/ww/en/about-us/newsroom/": {
       "title": "Schneider Electric Newsroom",
       "category": "Manufacturing DX and smart factory",
-      "sha256": "0be1026c29e2993ed3ab62d68d2eceda1b5ea8e97e3112ca7a1969d91a2da1c9",
+      "sha256": "62a535d200323f98546782d4334acdeaa6a1a2b96480670e1fb818c32772d9bd",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -198,14 +196,14 @@
     "https://catena-x.net/en/news": {
       "title": "Catena-X News",
       "category": "Regulation DX and product traceability",
-      "sha256": "d44406a846e16986be978c01569992b6432ba52e28bc2c1783b1a4d1f2463b12",
+      "sha256": "99311499ac0e0f9c153650d774fb5d31795146092d00a7f988e869b48e30a1c1",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://www.plattform-i40.de/IP/Navigation/EN/Manufacturing-X/Manufacturing-X.html": {
       "title": "Manufacturing-X",
       "category": "Regulation DX and product traceability",
-      "sha256": "2dc7de9d2be7da01ad2ca9c58ac0d973ee44a3f7d421fc34dc7bd7f65ebc972c",
+      "sha256": "c20243012e614d0b8df93c003617bd5790f66d6fe247dcb0423553e8b9b2dbce",
       "last_checked": "2026-12-16",
       "status": "ok"
     }
