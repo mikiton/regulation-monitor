@@ -10,7 +10,7 @@
     "https://www.thermofisher.com/blog/": {
       "title": "Thermo Fisher Scientific Products and Services News",
       "category": "Analytical instruments and laboratory AI",
-      "sha256": "5f0ecd39be97ab60b2d7734b8ea692ef7ef567a1c4b5bbb579f6686af34c4aef",
+      "sha256": "c86847874dfb2bdfca665f5ca66dfd491d66a52c11d2564f108bae01e1dfb77e",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -31,7 +31,7 @@
     "https://www.bruker.com/en/news-and-events/news.html": {
       "title": "Bruker News",
       "category": "Analytical instruments and laboratory AI",
-      "sha256": "0347739bcee9f0cb01b7796ed3ef979dbdb2d2e073b728a5a1c8608d5dbdb4df",
+      "sha256": "f534ee74fcbe3acda2572c620d2edd9d6b3a93445475ad816fff1ab3e615fd4c",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -115,7 +115,7 @@
     "https://www.gehealthcare.com/about/newsroom": {
       "title": "GE HealthCare Newsroom",
       "category": "Medical and diagnostics AI",
-      "sha256": "071b8b232115361b0a23e1ad23384a6898205c9a1114deffaa15140ce862a92d",
+      "sha256": "09de1e9d0985af4e296fbe63423a664de97f72ca4f5afe1178fc68ccee7590a3",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -157,7 +157,7 @@
     "https://www.sartorius.com/en/company/newsroom": {
       "title": "Sartorius Newsroom",
       "category": "Life science and lab automation platforms",
-      "sha256": "1b0fdc43241cbcc8405da0faeee0925b75b3d818ef3fcbcd5ac0e0050f559bdc",
+      "sha256": "5392dd6538a3d9eaaf2dc43e7eff9a79359eaa2191862b9a49aa55f30c12bd8a",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -178,7 +178,7 @@
     "https://www.illumina.com/company/news-center.html": {
       "title": "Illumina News Center",
       "category": "Life science and lab automation platforms",
-      "sha256": "553108ee0ec9ae90796a305d05c8020687007e0c0351f510637ad479c9722c4c",
+      "sha256": "78730e11bb52f12265fffb1238b9baea935d5caa1b872e5c8ca02c49bc8fdaae",
       "last_checked": "2026-12-16",
       "status": "ok"
     }
