@@ -3,21 +3,21 @@
     "https://openai.com/news/": {
       "title": "OpenAI News",
       "category": "Foundation models and generative AI",
-      "sha256": "9a62456ec6791a4c874b140f2a1b454d3ec1b9bada5eae7fa84060fc5c088371",
+      "sha256": "d4653fdeb971265cf05f96e5860ec7878bbbbc3beedf79972b815058825e2416",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://deepmind.google/discover/blog/": {
       "title": "Google DeepMind Blog",
       "category": "Foundation models and generative AI",
-      "sha256": "d93e2e60889ce9d2dfc0fb406a7dc46b08f5e75507253516150bf79d6db1bac1",
+      "sha256": "b69f0120d69bc31384001ffd66b3b0e0b3aedd10bd7b741194f35d5df48429b2",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://www.anthropic.com/news": {
       "title": "Anthropic News",
       "category": "Foundation models and generative AI",
-      "sha256": "3262aabcb6ccafc1c3ed924286289c18511147bc9bf09be0e16015ef84cbce7a",
+      "sha256": "3c8809c1a75ae40f865e51671a26c3bb38b60c7208a0a0b2932c9d458380d3f2",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -45,14 +45,14 @@
     "https://aws.amazon.com/blogs/machine-learning/": {
       "title": "AWS Machine Learning Blog",
       "category": "Enterprise AI and platforms",
-      "sha256": "3b9a6be19c93000d724685312b47c9a3e7a73652dedad82e3eb95ca5d15ecfd7",
+      "sha256": "57d8b8a9cc49605af10ae0127a412a56d9b4c3aec71d9434750f25935cf29aa9",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://cloud.google.com/blog/products/ai-machine-learning": {
       "title": "Google Cloud AI Blog",
       "category": "Enterprise AI and platforms",
-      "sha256": "fa68b602fe79b4e6cdbb2d94302f2c0bf6442a9d4b23fc9d0d97b9e171e53d40",
+      "sha256": "9b526991cbb864a5d27eb6954b63c62c552f688b727308eb729d3fecea6ee44e",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -87,14 +87,14 @@
     "https://airc.nist.gov/": {
       "title": "NIST AI Resource Center",
       "category": "AI governance and regulation",
-      "sha256": "8597c5e7f28192861c1d8736f41b08af2f174226e6d4c2dc9a53370cc2184e12",
+      "sha256": "fdd4c093a9f74cb1bd684ce7ed552340a686cf976eb13b8dad133d5048da28a8",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://hai.stanford.edu/news": {
       "title": "Stanford HAI News",
       "category": "AI safety and research",
-      "sha256": "cabe5663f48128868ae5e674b9679678ad4947edbaf7bba954a67746234fb2bf",
+      "sha256": "b3514acea1d9fde140044f068458da3d66895fea4d73b8a56823311ee35e3b36",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
@@ -108,14 +108,14 @@
     "https://arxiv.org/list/cs.AI/recent": {
       "title": "arXiv cs.AI recent",
       "category": "AI safety and research",
-      "sha256": "5bda185f1cb187bfcae0c894c48d72545294d9ea6c11653f88467456a49ca999",
+      "sha256": "1a2d1c7b8b140ab15bdb418b58a644b01ecf9a9ecf811d8d11ebd3158e6f802b",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
     "https://arxiv.org/list/cs.LG/recent": {
       "title": "arXiv cs.LG recent",
       "category": "AI safety and research",
-      "sha256": "966e6767c7b1e68189ef2e4d3ac58924b71c0492f29e8679ad435f546b1f95eb",
+      "sha256": "82aa519ac50fec40080232a8f01428c1bb5692973c48ac44190cec12b6d54127",
       "last_checked": "2026-12-16",
       "status": "ok"
     },
