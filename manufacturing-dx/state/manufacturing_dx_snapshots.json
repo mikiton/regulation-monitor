@@ -4,14 +4,14 @@
       "title": "SAP News Center",
       "category": "SAP and ERP",
       "sha256": "ce8c3ebeb5e90b1a02cb3f961db7a998a7981a42e666bfbbbdccbf32f387bed4",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.sap.com/products/artificial-intelligence.html": {
       "title": "SAP Business AI",
       "category": "SAP and ERP",
       "sha256": "713b7e789db7fde9cb5b8c6598173546dbba2dea2de41ed33245ca7cff7737c7",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/artificial-intelligence.html"
     },
@@ -19,7 +19,7 @@
       "title": "SAP S/4HANA Cloud ERP",
       "category": "SAP and ERP",
       "sha256": "eadbd18a72b0485432340096766263e97a609effc42612b1d0594809b94cac84",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/erp/s4hana.html"
     },
@@ -27,14 +27,15 @@
       "title": "SAP Business Technology Platform",
       "category": "SAP and ERP",
       "sha256": "cc630a06f5382691c5324a7af62109dd29f23437419c4c37bbef10a796369ec8",
-      "last_checked": "2026-12-23",
-      "status": "ok"
+      "last_checked": "2026-12-24",
+      "status": "error",
+      "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/technology-platform.html"
     },
     "https://www.sap.com/products/scm/integrated-business-planning.html": {
       "title": "SAP Integrated Business Planning",
       "category": "SAP and ERP",
       "sha256": "1e4f167097473ea8ccc99e0c7abf7d9c31b9b8065547666188937e24ed0d3246",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/scm/integrated-business-planning.html"
     },
@@ -42,91 +43,91 @@
       "title": "SAP Digital Manufacturing",
       "category": "SAP and ERP",
       "sha256": "2899ab67ff13d338caa1c725f5e533b85ac627757c5fe6537c37be3bbc044f51",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.sap.com/products/scm/digital-manufacturing.html"
     },
     "https://blogs.sw.siemens.com/": {
       "title": "Siemens Digital Industries Software Blog",
       "category": "PLM and digital thread",
-      "sha256": "b6cb12bc1747566d722872df3caf42405aec45df91a579ffaab63e0903ee0c8b",
-      "last_checked": "2026-12-23",
+      "sha256": "4f7edb2e5804186e7821de5215841a84275c9104b292278abebba2e6ec1fb8e7",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://plm.sw.siemens.com/en-US/teamcenter/": {
       "title": "Siemens Teamcenter",
       "category": "PLM and digital thread",
       "sha256": "ca67dfc1a74276cc7ece068c590f73b4439232e6bc253971651fdf9d193f72d3",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.3ds.com/newsroom": {
       "title": "Dassault Systemes Newsroom",
       "category": "PLM and digital thread",
       "sha256": "726de00466ad549af6dc466cbdc528f2f321067b200df3023548317587de9eee",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.ptc.com/en/news": {
       "title": "PTC News",
       "category": "PLM and digital thread",
       "sha256": "a3389ef4beeb9c64774370e5781372f6ed5d86702363752bfcd1e21a1fb866b5",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.ptc.com/en/products/windchill": {
       "title": "PTC Windchill",
       "category": "PLM and digital thread",
-      "sha256": "76af3374d41a89dea5585a771ccc2ea8b927ba7f0ed50217dabf1734260082b8",
-      "last_checked": "2026-12-23",
+      "sha256": "ad75129d2cee2eeb742b40f3ff131530292af303c85bc1c5ce78920b0b454c3a",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.kinaxis.com/en/newsroom": {
       "title": "Kinaxis Newsroom",
       "category": "SCM and planning",
       "sha256": "cfce07b47a00af48dceb45c17c1e21f8d4fc59aab5fc1a2f97903cdd220b0f57",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://media.blueyonder.com/": {
       "title": "Blue Yonder Newsroom",
       "category": "SCM and planning",
       "sha256": "4381dddb333c224269f427fb54568ff8803050b136ac0c9dd80fb54333483cfd",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://o9solutions.com/company/newsroom/": {
       "title": "o9 Solutions Newsroom",
       "category": "SCM and planning",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://o9solutions.com/company/newsroom"
     },
     "https://blogs.oracle.com/scm/": {
       "title": "Oracle Supply Chain Management Blog",
       "category": "SCM and planning",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://blogs.oracle.com/scm/"
     },
     "https://www.microsoft.com/en-us/dynamics-365/products/supply-chain-management": {
       "title": "Microsoft Supply Chain Platform",
       "category": "SCM and planning",
-      "sha256": "ef3624518558b5d95ed605c8084799af2cc003b81b3e1c8b03194c0fb355f840",
-      "last_checked": "2026-12-23",
+      "sha256": "5ac03f2b74ecdf06ef29e7e3224809ed2ea1af6b54feb142248fb837a011ee0c",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/": {
       "title": "Microsoft Manufacturing Blog",
       "category": "Manufacturing DX and smart factory",
       "sha256": "dde191f2a2b93fc14b82e563c80c27552c82a7a6c9542c884a903c206766c76a",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://aws.amazon.com/blogs/industries/category/industries/industrial/": {
       "title": "AWS Industrial Blog",
       "category": "Manufacturing DX and smart factory",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "404 Client Error:  for url: https://aws.amazon.com/blogs/industries/category/industries/industrial/"
     },
@@ -134,20 +135,20 @@
       "title": "Google Cloud Manufacturing Blog",
       "category": "Manufacturing DX and smart factory",
       "sha256": "c3cef8116810a76860559c12e7c4db6bf531ceb4ae470cdeadb6c577adacd98c",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.se.com/ww/en/about-us/newsroom/": {
       "title": "Schneider Electric Newsroom",
       "category": "Manufacturing DX and smart factory",
-      "sha256": "4573aec86d997a3577d5930026f93555d327aadd6f3232a4b6d64d8c5ad8a400",
-      "last_checked": "2026-12-23",
+      "sha256": "d4d58fb1c70b8ce845cdf83c998839b6ba8fc9ec810b156ce1fe023526428a49",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.bosch-presse.de/pressportal/de/en/press-release.html": {
       "title": "Bosch Press Portal",
       "category": "Manufacturing DX and smart factory",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "404 Client Error:  for url: https://www.bosch-presse.de/pressportal/de/en/press-release.html"
     },
@@ -155,57 +156,57 @@
       "title": "Mitsubishi Electric News Releases",
       "category": "Manufacturing DX and smart factory",
       "sha256": "77e9e6b92c6104b4e235442c0bb34208fdfef438492332ad4e35019a427dc942",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.hitachi.com/New/cnews/index.html": {
       "title": "Hitachi News Releases",
       "category": "Manufacturing DX and smart factory",
       "sha256": "45a43451d5f782057125f435db53038cce4af976b7ca6aad0cda4782449a3a14",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.nec.com/en/press/": {
       "title": "NEC News Releases",
       "category": "Manufacturing DX and smart factory",
       "sha256": "a164cab7ce2755093d154f575061e06e78050ac3ecbfe19bfc5098744119dd50",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.fujitsu.com/global/about/resources/news/": {
       "title": "Fujitsu News",
       "category": "Manufacturing DX and smart factory",
       "sha256": "362b82d4d3c2b955bd0ec43656c4c6c653bdecebad42369b39db52fc20c06b8c",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "429 Client Error: Too Many Requests for url: https://global.fujitsu/en-global/newsroom"
     },
     "https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation_en": {
       "title": "European Commission - Ecodesign for Sustainable Products Regulation",
       "category": "Regulation DX and product traceability",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation_en"
     },
     "https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation/digital-product-passport_en": {
       "title": "European Commission - Digital Product Passport",
       "category": "Regulation DX and product traceability",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "error",
-      "error": "404 Client Error: Not Found for url: https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation/digital-product-passport_en"
+      "error": "429 Client Error: Too Many Requests for url: https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/sustainable-products/ecodesign-sustainable-products-regulation/digital-product-passport_en"
     },
     "https://catena-x.net/en/news": {
       "title": "Catena-X News",
       "category": "Regulation DX and product traceability",
       "sha256": "d44406a846e16986be978c01569992b6432ba52e28bc2c1783b1a4d1f2463b12",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "status": "ok"
     },
     "https://www.plattform-i40.de/IP/Navigation/EN/Manufacturing-X/Manufacturing-X.html": {
       "title": "Manufacturing-X",
       "category": "Regulation DX and product traceability",
-      "sha256": "6fa0e5c3f54d2853c5399830df25861ef7613a93de24fdedfcf5766d2eef3681",
-      "last_checked": "2026-12-23",
+      "sha256": "95d2b712639a5ab69e33c11a3438cd5fdddd7ddf02f29ebbfc6efd0fab4c0146",
+      "last_checked": "2026-12-24",
       "status": "ok"
     }
   }
