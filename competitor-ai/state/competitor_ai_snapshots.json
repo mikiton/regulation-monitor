@@ -3,7 +3,7 @@
     "https://corporate.thermofisher.com/en/newsroom.html": {
       "title": "Thermo Fisher Scientific Newsroom",
       "category": "Analytical instruments and laboratory AI",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://corporate.thermofisher.com/en/newsroom.html"
     },
@@ -11,48 +11,49 @@
       "title": "Thermo Fisher Scientific Products and Services News",
       "category": "Analytical instruments and laboratory AI",
       "sha256": "3b9bea8165b8f70562e151125b90af663750377fd9b6f9c1b7843d9aa2bb593a",
-      "last_checked": "2027-01-01",
-      "status": "ok"
+      "last_checked": "2027-01-02",
+      "status": "error",
+      "error": "Exceeded 30 redirects."
     },
     "https://www.agilent.com/about/newsroom": {
       "title": "Agilent Newsroom",
       "category": "Analytical instruments and laboratory AI",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.agilent.com/about/newsroom"
     },
     "https://www.waters.com/nextgen/us/en/about-waters/newsroom.html": {
       "title": "Waters Newsroom",
       "category": "Analytical instruments and laboratory AI",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.waters.com/nextgen/us/en/about-waters/newsroom.html"
     },
     "https://www.bruker.com/en/news-and-events/news.html": {
       "title": "Bruker News",
       "category": "Analytical instruments and laboratory AI",
-      "sha256": "cb27205321e708dd1467fa096cd9812d0f028ca0c71bf74c65ac08dec880dad8",
-      "last_checked": "2027-01-01",
+      "sha256": "a93e479ad7d98fb8e6d44f768d8e527d53c27d5213b24933bb83d6f2f660e5cf",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.revvity.com/newsroom": {
       "title": "Revvity Newsroom",
       "category": "Analytical instruments and laboratory AI",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.revvity.com/newsroom"
     },
     "https://www.mt.com/us/en/home/aboutus/news.html": {
       "title": "Mettler-Toledo News",
       "category": "Analytical instruments and laboratory AI",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.mt.com/us/en/home/aboutus/news.html"
     },
     "https://www.bio-rad.com/en-us/corporate/newsroom": {
       "title": "Bio-Rad Newsroom",
       "category": "Analytical instruments and laboratory AI",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.bio-rad.com/en-us/corporate/newsroom"
     },
@@ -60,35 +61,35 @@
       "title": "Danaher News",
       "category": "Danaher operating companies",
       "sha256": "caa880bf75f18bd99b7614660e98d805fabf80ddf65031cf176e88e5e075c4b2",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.danaher.com/news"
     },
     "https://sciex.com/about-us/news": {
       "title": "SCIEX News",
       "category": "Danaher operating companies",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://sciex.com/about-us/news"
     },
     "https://www.beckman.com/about-us/newsroom": {
       "title": "Beckman Coulter Newsroom",
       "category": "Danaher operating companies",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.beckman.com/about-us/newsroom"
     },
     "https://www.leicabiosystems.com/about/news/": {
       "title": "Leica Biosystems News",
       "category": "Danaher operating companies",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://www.leicabiosystems.com/about/news/"
     },
     "https://www.cepheid.com/en-US/news.html": {
       "title": "Cepheid News",
       "category": "Danaher operating companies",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://www.cepheid.com/en-US/news.html"
     },
@@ -96,48 +97,49 @@
       "title": "Roche Media Releases",
       "category": "Medical and diagnostics AI",
       "sha256": "09b9246cd51f73d9f063772a4f9645a0a648b8c6920342d1f9b2051b13c7da0f",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.siemens-healthineers.com/press": {
       "title": "Siemens Healthineers Press",
       "category": "Medical and diagnostics AI",
       "sha256": "f3d9f042b7e56686db52e7b935a12aa098b51500e3da0f10a63803f7ac0d361f",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.philips.com/a-w/about/news/home.html": {
       "title": "Philips News Center",
       "category": "Medical and diagnostics AI",
-      "sha256": "8b30bafce7f5cc1c24f305ac0a9b757cbeab0674a7329c567a7abb9bdb1d70db",
-      "last_checked": "2027-01-01",
+      "sha256": "58326fa85196cd24a66da66c5fb36165979a0c75dc7c186a8e8ce52b451ef7d6",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.gehealthcare.com/about/newsroom": {
       "title": "GE HealthCare Newsroom",
       "category": "Medical and diagnostics AI",
       "sha256": "74a22f6fbf4d7b522fa33c396664f6b01f0794504686eb88f53a2ae336c377a2",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.jeol.com/news/": {
       "title": "JEOL News",
       "category": "Japanese analytical and measurement competitors",
       "sha256": "56046a8ce9a3aaa8118fa656bad06b1aada33bf1d255d0d6f38251c3c297e1b8",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.horiba.com/int/company/news/": {
       "title": "HORIBA News",
       "category": "Japanese analytical and measurement competitors",
       "sha256": "0eabed42514ea54d8e689fce401854344fddf40f23ed138678f21f13c4b6b36b",
-      "last_checked": "2027-01-01",
-      "status": "ok"
+      "last_checked": "2027-01-02",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.horiba.com', port=443): Read timed out. (read timeout=25)"
     },
     "https://www.hitachi-hightech.com/global/en/news/": {
       "title": "Hitachi High-Tech News Releases",
       "category": "Japanese analytical and measurement competitors",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.hitachi-hightech.com/global/en/news/"
     },
@@ -145,42 +147,42 @@
       "title": "Nikon News",
       "category": "Japanese analytical and measurement competitors",
       "sha256": "9637d175d4e4e1cf487c9fe1644e96351be05ce503938eb0884e937310102ee2",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.olympus-global.com/news/": {
       "title": "Olympus News",
       "category": "Japanese analytical and measurement competitors",
       "sha256": "2ead021232f11792b83bb12cdfc39039bafa842b6bf855f7af09fe949fd9e8c6",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.sartorius.com/en/company/newsroom": {
       "title": "Sartorius Newsroom",
       "category": "Life science and lab automation platforms",
       "sha256": "1b0fdc43241cbcc8405da0faeee0925b75b3d818ef3fcbcd5ac0e0050f559bdc",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.tecan.com/news": {
       "title": "Tecan News",
       "category": "Life science and lab automation platforms",
       "sha256": "21a094aee722dc0b8b148b83e0a811da25138e5186d59525875721353482fcc5",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "ok"
     },
     "https://www.hamiltoncompany.com/automated-liquid-handling/news-events": {
       "title": "Hamilton Robotics News",
       "category": "Life science and lab automation platforms",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error",
       "error": "403 Client Error: Forbidden for url: https://www.hamiltoncompany.com/automated-liquid-handling/news-events"
     },
     "https://www.illumina.com/company/news-center.html": {
       "title": "Illumina News Center",
       "category": "Life science and lab automation platforms",
-      "sha256": "91e2a85227ff751f56131afd64f61db9d040fe7ccf36a21c72de88e2a0f1f840",
-      "last_checked": "2027-01-01",
+      "sha256": "cc4bbd694071eebce4a08fffb1596e7e01b71c98b596e367360bc72b19743901",
+      "last_checked": "2027-01-02",
       "status": "ok"
     }
   }
